@@ -4,9 +4,8 @@ A community web project with pages for municipal information, notices, fault rep
 
 ## Project structure
 
-- `assets/css/` contains stylesheets.
-- `assets/js/` contains JavaScript files.
-- PHP and HTML pages remain in the project root so their existing page links and includes are not moved.
+- `assets/css/` contains three stylesheets that had no detected references in the repository.
+- Other stylesheets, scripts, PHP and HTML pages remain in the project root until their links can be checked and updated safely.
 
 ## Running the project
 
@@ -14,4 +13,4 @@ This project uses PHP and a database. GitHub Pages serves static files only and 
 
 ## Security
 
-The repository previously exposed database connection details. If those credentials are in use, revoke or rotate them. Removing them from the latest version alone does not remove them from Git history. Do not commit new passwords or private data.
+The repository exposed database connection details. If those credentials are in use, revoke or rotate them. Removing them from the latest version alone does not remove them from Git history. Do not commit new passwords or private data.
