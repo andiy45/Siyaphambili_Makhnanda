@@ -4,7 +4,8 @@ A community web project with pages for municipal information, notices, fault rep
 
 ## Project structure
 
-- `assets/css/` contains three stylesheets that had no detected references in the repository.
+- `assets/css/` contains stylesheets, including notice pages and three files with no detected references.
+- `assets/js/` contains the landing page calendar and weather script.
 - Other stylesheets, scripts, PHP and HTML pages remain in the project root until their links can be checked and updated safely.
 
 ## Running the project
