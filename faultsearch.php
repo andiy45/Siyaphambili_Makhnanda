@@ -106,7 +106,7 @@ if ($search == "") {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Makana Municipality</title>
-    <link rel="stylesheet" href="assets/css/home 1.css">
+    <link rel="stylesheet" href="home 1.css">
     </head>
 
 <body>
