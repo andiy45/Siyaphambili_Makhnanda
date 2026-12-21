@@ -62,7 +62,7 @@ $resultNotices = mysqli_query($conn, $sqlNotices);
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Notices | Makana Municipality</title>
     <link rel="stylesheet" href="home 1.css">
-    <link rel="stylesheet" href="notices.css">
+    <link rel="stylesheet" href="assets/css/notices.css">
         
 </head>
 
