@@ -61,7 +61,7 @@ $totalNotices = (int)($totalRow['total'] ?? 0);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manage Notices | Makana Municipality</title>
-    <link rel="stylesheet" href="notice_manager.css">
+    <link rel="stylesheet" href="assets/css/notice_manager.css">
 </head>
 <body>
 
